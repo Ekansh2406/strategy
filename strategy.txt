@@ -1,0 +1,10 @@
+Regime Classification
+              Market state determined using ATR as a percentage of price.
+              Trending regime: ATR % > defined threshold.
+              Sideways regime: ATR % ≤ threshold.
+Trending Regime Rules
+               Entry: Hull Moving Average (HMA) crossover signals 
+                Exit: ATR-based stop loss with take profit .
+Sideways Regime Rules
+             Entry: Bollinger Band reversal signals 
+            Exit:  ATR-based stop loss with take profit .
